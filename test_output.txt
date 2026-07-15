@@ -1,0 +1,29 @@
+﻿TITLE: Federal Reserve Raises Interest Rates by 25 Basis Points
+ARTICLE LENGTH: 185 words
+
+Loading model and running pipeline...
+[EmbeddingModel] Loading model: all-MiniLM-L6-v2
+
+--- SUMMARY ---
+This marks the eleventh rate hike since March 2022 as the central bank continues its fight against inflation. The move was widely anticipated by financial markets, with most economists predicting the increase. Analysts suggest that this could be the final rate increase in the current tightening cycle, though the Fed left the door open for further adjustments based on incoming economic data.
+
+--- METRICS ---
+Original sentences: 10
+Summary sentences: 3
+Compression ratio: 0.3351
+Original words: 185
+Summary words: 62
+Avg similarity: 0.3012
+Graph info: {'nodes': 10, 'edges': 44, 'density': 0.9778}
+
+--- TOP SENTENCES ---
+  [0.1123] #2: This marks the eleventh rate hike since March 2022 as the central bank continues its fight...
+  [0.1175] #4: The move was widely anticipated by financial markets, with most economists predicting the ...
+  [0.1292] #10: Analysts suggest that this could be the final rate increase in the current tightening cycl...
+
+--- ROUGE EVALUATION ---
+  rouge1: P=1.0000 R=0.3316 F1=0.4980
+  rouge2: P=0.9672 R=0.3172 F1=0.4777
+  rougeL: P=1.0000 R=0.3316 F1=0.4980
+
+SUCCESS - Full pipeline verified!

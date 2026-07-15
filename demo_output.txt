@@ -1,0 +1,12 @@
+========================================================================
+Traceback (most recent call last):
+  File "D:\financial-news-summarizer\main.py", line 139, in <module>
+    main()
+  File "D:\financial-news-summarizer\main.py", line 131, in main
+    run_demo()
+  File "D:\financial-news-summarizer\main.py", line 70, in run_demo
+    print(f"\U0001f4f0  DEMO ? {title}")
+  File "C:\Users\Manisankar\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f4f0' in position 0: character maps to <undefined>

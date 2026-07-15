@@ -1,0 +1,2 @@
+[text_utils] Newspaper3k extraction failed/skipped: Article `download()` failed with 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Finance on URL https://en.wikipedia.org/wiki/Finance
+[text_utils] Fallback BeautifulSoup extraction failed: 403 Client Error: Forbidden for url: https://en.wikipedia.org/wiki/Finance
